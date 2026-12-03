@@ -7,7 +7,7 @@
 ---
 
 ## 🦉 Core Philosophy  
-> "Simplicity is the ultimate sophistication."  
+> "Simplicity is the ultimate sophistication."   
 > * Leonardo da Vinci [1] 
 
 - **🛠️ Distributed Systems Architect** 
