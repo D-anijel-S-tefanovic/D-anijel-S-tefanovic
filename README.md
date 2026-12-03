@@ -21,7 +21,7 @@
 ## 🔭 Current Focus  
 - **Deep Dive**: Build LLM From Scratch - Sebastian Raschka 
 - **Contributor Project**: [Apache Spark](https://github.com/apache/spark)
-- **Weekend Project**: [Forth Interpreter](https://github.com/D-anijel-S-tefanovic/forth-interpreter)
+- **Weekend Project**: [Forth Interpreter](https://github.com/D-anijel-S-tefanovic/forth-interpreter) 
 ---
 
 ## 🤝 Let's Collaborate  
